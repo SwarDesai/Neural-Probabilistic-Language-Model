@@ -4,12 +4,11 @@ This project implements a character-level Neural Probabilistic Language Model (N
 
 ## **Table of Contents**
 
-* [Overview](https://www.google.com/search?q=%23-overview)  
-* [How It Works](https://www.google.com/search?q=%23-how-it-works)  
-* [Model Architecture](https://www.google.com/search?q=%23-model-architecture)  
-* [Dataset](https://www.google.com/search?q=%23-dataset)  
-* [Results](https://www.google.com/search?q=%23-results)  
-* [How to Run](https://www.google.com/search?q=%23-how-to-run)
+* [Overview](https://github.com/SwarDesai/Neural-Probabilistic-Language-Model#overview)  
+* [How It Works](https://github.com/SwarDesai/Neural-Probabilistic-Language-Model#how-it-works)  
+* [Model Architecture](https://github.com/SwarDesai/Neural-Probabilistic-Language-Model#model-architecture)  
+* [Dataset](https://github.com/SwarDesai/Neural-Probabilistic-Language-Model#dataset)  
+* [Results](https://github.com/SwarDesai/Neural-Probabilistic-Language-Model#results)  
 
 ---
 
